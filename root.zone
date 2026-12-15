@@ -1,5 +1,5 @@
-.					      86400 IN SOA	a.root-servers.net. nstld.verisign-grs.com. 2026121501 1800 900 604800 86400
-.					      86400 IN RRSIG	SOA 8 0 86400 20261228170000 20261215160000 8763 . pBiRCf7p9el0p1FmGqijcVh1pNfoSUbgViy4x7QZGeuUbB0SovQSHivG YJ2KUey0S5uIfDv9A/g21XktbcZf5wLyMAnSOnscSSIG8R6x+CYiigdO zT9rmeBGMmNlLrGoeHnpClIJrjXGVM7Ek8pHJZVvLOFT5zW1CcBtXbF5 HI5e5CUft/P2tFCrYku8CuR4sazngAy1Nw2f/p0vfe/e2nEuzHn7F0In RIcVfC1nxUGbEiQ/OK53ZbHxWJhFqMiD2ucwoz0OcEI0gsdb8yLH7u+c 1LLarcEf8G8op4jJN1/4ChG+gNE/ZqxXAt4WjnkZ91xPpI+t0TZbDvFj 2aYKqw==
+.					      86400 IN SOA	a.root-servers.net. nstld.verisign-grs.com. 2026121502 1800 900 604800 86400
+.					      86400 IN RRSIG	SOA 8 0 86400 20261228210000 20261215200000 8763 . uAVZOTe8uEpFoQNGFrTtIkbZIXPoQC9Vdx0051BmIVPmX9hDcXJcHIk9 goqE/KKnadO8mQUZWSPif9OKu/wwNP83zopuF9XndvWRQ1XHsZgDuAzu MNdYL2mdtNjO++bES2JT1CE8bfwU0L4OQDLjFdXQZQoez5d4XwFYgfKb iE+KkTWeSaeTad2Tv9Om42qHqE78dwBaMV2kuVCd/JGopCq4mb/ux78p ajDg0y52cGNWMyLBWpWXA9f/AbBBdUbMVH8Ma/Gkil6yW2HaXTDcZogI yLijeAwbZZ+9nXsXIXBs20asgXRA3nAQbF3MPuYvnrYjPECfOr17iAL8 BZkaWg==
 .					      518400 IN	NS	a.root-servers.net.
 .					      518400 IN	NS	b.root-servers.net.
 .					      518400 IN	NS	c.root-servers.net.
@@ -18,7 +18,7 @@
 .					      172800 IN	DNSKEY	257 3 8 AwEAAaz/tAm8yTn4Mfeh5eyI96WSVexTBAvkMgJzkKTOiW1vkIbzxeF3 +/4RgWOq7HrxRixHlFlExOLAJr5emLvN7SWXgnLh4+B5xQlNVz8Og8kv ArMtNROxVQuCaSnIDdD5LKyWbRd2n9WGe2R8PzgCmr3EgVLrjyBxWezF 0jLHwVN8efS3rCj/EWgvIWgb9tarpVUDK/b58Da+sqqls3eNbuv7pr+e oZG+SrDK6nWeL3c6H5Apxz7LjVc1uTIdsIXxuOLYA4/ilBmSVIzuDWfd RUfhHdY6+cn8HFRm+2hM8AnXGXws9555KrUB5qihylGa8subX2Nn6UwN R1AkUTV74bU=
 .					      172800 IN	DNSKEY	257 3 8 AwEAAa96jeuknZlaeSrvyAJj6ZHv28hhOKkx3rLGXVaC6rXTsDc449/c idltpkyGwCJNnOAlFNKF2jBosZBU5eeHspaQWOmOElZsjICMQMC3aeHb GiShvZsx4wMYSjH8e7Vrhbu6irwCzVBApESjbUdpWWmEnhathWu1jo+s iFUiRAAxm9qyJNg/wOZqqzL/dL/q8PkcRU5oUKEpUge71M3ej2/7CPqp dVwuMoTvoB+ZOT4YeGyxMvHmbrxlFzGOHOijtzN+u1TQNatX2XBuzZNQ 1K+s2CXkPIZo7s6JgZyvaBevYtxPvYLw4z9mR7K2vaF18UYH9Z9GNUUe ayffKC73PYc=
 .					      172800 IN	RRSIG	DNSKEY 8 0 172800 20261231000000 20261210000000 38696 . bCL8cezm7maLfBfCaX7cP4IbFJ6tkQjg9XGMtE7DN4yBHSBIx8o60YmL ZGNOctfL/8jGx1FVwQangHdevItdaa1aErT/JbfXIUfl75zcGXdSEKgg nbbGP8Or2FqTMoQZ93ZTZ9Fd1IpkaNHXYZNTW+/x6YlFykSe9kYTnwhX 3XX/J54zO5byPgNAxI0Sb6gC1QHhaxea+VbTHOXSKcUbZYoajyvxwbpR gBqBJJXFtNx4TWIgPtR0ON4rS5VMxg136GvBPQo5DnEhTSOUQtqT6gWY CpsdeUmDNB3Rf1mehzv5N2NyxKYlPEfG3c85Zsw/4TkiJPpS4JuxTkmj 44Qb4A==
-.					      86400 IN ZONEMD	2026121501 1 1 ECB5E5B66844664D7EED1C153CFAB4D800F708F4AE82E09CFCA29A27 9D899B2DE472E5EA12D3FDBAB087AB2876D16C0F
+.					      86400 IN ZONEMD	2026121502 1 1 24BE8D00265F5CBFFEB03FC2CC64C7EDB3726E2EAD6B5A778F642FAC 00D7750ED49F8E9A30E84F88643EB5E8ED27ABF2
 aaa.					      172800 IN	NS	a.nic.aaa.
 aaa.					      172800 IN	NS	b.nic.aaa.
 aaa.					      172800 IN	NS	c.nic.aaa.
@@ -760,7 +760,6 @@ americanfamily.				      172800 IN	NS	c.nic.americanfamily.
 americanfamily.				      172800 IN	NS	x.nic.americanfamily.
 americanfamily.				      172800 IN	NS	y.nic.americanfamily.
 americanfamily.				      172800 IN	NS	z.nic.americanfamily.
-americanfamily.				      86400 IN DS	16975 8 2 50D98DC6D7A2BC4CE8121A409EF96E22EA6FF8B0334F0629151093AC 247BD80F
 americanfamily.				      86400 IN DS	20560 13 2 F5515B9D5F42AFDCD509256080D4098D625972F7B3C005C28F863FC8 E3090D2A
 americanfamily.				      86400 IN NSEC	amex. NS DS RRSIG NSEC
 a.nic.americanfamily.			      172800 IN	A	37.209.192.9
@@ -803,7 +802,6 @@ amfam.					      172800 IN	NS	x.nic.amfam.
 amfam.					      172800 IN	NS	y.nic.amfam.
 amfam.					      172800 IN	NS	z.nic.amfam.
 amfam.					      86400 IN DS	3687 13 2 3E439E059E70BB076F771BA8DF44BD097260B564C205CB2FCA170E44 0A99D71F
-amfam.					      86400 IN DS	56680 8 2 18AFBE180BF3DDDE328E5F7E0D2BB7869DB47AB073A3D4F29A7BE3E6 5BDCA003
 amfam.					      86400 IN NSEC	amica. NS DS RRSIG NSEC
 a.nic.amfam.				      172800 IN	A	37.209.192.9
 a.nic.amfam.				      172800 IN	AAAA	2001:dcd:1::9
@@ -1008,6 +1006,7 @@ aramco.					      172800 IN	NS	ns4.dns.nic.aramco.
 aramco.					      172800 IN	NS	ns5.dns.nic.aramco.
 aramco.					      172800 IN	NS	ns6.dns.nic.aramco.
 aramco.					      86400 IN DS	6265 8 2 AEB0CBB0275B05900F98A2F97CB6A47ACCF5D2F559439DDC79AFC695 341A9DEE
+aramco.					      86400 IN DS	20989 13 2 4470F9C90C1141C0005593E07A9007FC2FE57DEDA66D6F9400EFE564 D1A26D60
 aramco.					      86400 IN NSEC	archi. NS DS RRSIG NSEC
 a.nic.aramco.				      172800 IN	A	37.209.192.9
 a.nic.aramco.				      172800 IN	AAAA	2001:dcd:1::9
@@ -1215,7 +1214,6 @@ athleta.				      172800 IN	NS	c.nic.athleta.
 athleta.				      172800 IN	NS	ns1.dns.nic.athleta.
 athleta.				      172800 IN	NS	ns2.dns.nic.athleta.
 athleta.				      172800 IN	NS	ns3.dns.nic.athleta.
-athleta.				      86400 IN DS	14776 8 2 CC5CE98FE2C8EBB8DA9B7CEF6EFAE743B1B92A8B60D276C42510FD7C 55177632
 athleta.				      86400 IN DS	25050 13 2 4556EE1CFDDAD4C8DD492C5E88C0E0D6F5B603E7E515EB878B2440B0 7D079BB1
 athleta.				      86400 IN NSEC	attorney. NS DS RRSIG NSEC
 a.nic.athleta.				      172800 IN	A	37.209.192.9
@@ -1580,7 +1578,6 @@ banamex.				      172800 IN	NS	ns1.dns.nic.banamex.
 banamex.				      172800 IN	NS	ns2.dns.nic.banamex.
 banamex.				      172800 IN	NS	ns3.dns.nic.banamex.
 banamex.				      86400 IN DS	22391 13 2 30C2D0EFD7FC68C17255B9C2AF3ECCC5FC5FFA02F9C5836C9AFE2D75 1996C22B
-banamex.				      86400 IN DS	38095 8 2 EB04C740FB681AB87A2376CFB9E5CE3A865F930DA98246836670D0BB 29478229
 banamex.				      86400 IN NSEC	band. NS DS RRSIG NSEC
 a.nic.banamex.				      172800 IN	A	37.209.192.9
 a.nic.banamex.				      172800 IN	AAAA	2001:dcd:1::9
@@ -2997,7 +2994,6 @@ calvinklein.				      172800 IN	NS	c.nic.calvinklein.
 calvinklein.				      172800 IN	NS	ns1.dns.nic.calvinklein.
 calvinklein.				      172800 IN	NS	ns2.dns.nic.calvinklein.
 calvinklein.				      172800 IN	NS	ns3.dns.nic.calvinklein.
-calvinklein.				      86400 IN DS	46744 8 2 BB8A91F6ED57B17DA3D9F3F91B7ECE068799BA0F09C5310BCBC80150 BF1555A3
 calvinklein.				      86400 IN DS	55231 13 2 7A04877C7A2A472783E62B2D663EDBDACA7A53D0EB6DACF230BDFEDB C056A018
 calvinklein.				      86400 IN NSEC	cam. NS DS RRSIG NSEC
 a.nic.calvinklein.			      172800 IN	A	37.209.192.9
@@ -21166,6 +21162,7 @@ xn--mgba3a3ejt.				      172800 IN	NS	ns4.dns.nic.xn--mgba3a3ejt.
 xn--mgba3a3ejt.				      172800 IN	NS	ns5.dns.nic.xn--mgba3a3ejt.
 xn--mgba3a3ejt.				      172800 IN	NS	ns6.dns.nic.xn--mgba3a3ejt.
 xn--mgba3a3ejt.				      86400 IN DS	11089 8 2 C3A28D5F3C622803433961C5B5769C4DF33E5C83ABE9D1C2DD78FF46 57FC8468
+xn--mgba3a3ejt.				      86400 IN DS	25024 13 2 EECEEEFD620492F678D75E2C2EAB499417D131206F6E0C48F12A20CA 69B00D30
 xn--mgba3a3ejt.				      86400 IN NSEC	xn--mgba3a4f16a. NS DS RRSIG NSEC
 a.nic.xn--mgba3a3ejt.			      172800 IN	A	37.209.192.9
 a.nic.xn--mgba3a3ejt.			      172800 IN	AAAA	2001:dcd:1::9
