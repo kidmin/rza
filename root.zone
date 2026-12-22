@@ -1,5 +1,5 @@
-.					      86400 IN SOA	a.root-servers.net. nstld.verisign-grs.com. 2026122200 1800 900 604800 86400
-.					      86400 IN RRSIG	SOA 8 0 86400 20270104050000 20261222040000 8763 . j60145wBiZi2vyFr4Y5xq2RG2jZVGnCnJA+zzaZiLnaeM0kqoMFv2kHl WNRnvxHT2iFE3SoJDgVb/70Y2y4mXkGSV2WrN/gDfYIM5DwzvnLQk0GP C9wFWBc83/uzulfyFmXNrYtS6FVDYQDyDGmCtHk58BJh3eF2iN5/X7k9 W8Ve7Dd9LCLa1EYZ5ojC8SsaXgUdeElCMcIxBFpdE3fElsCOHIirUpOP z9h7gfqMwcDDmNYG+pOsDmBk6ky3tz9YNoJsCcmNNSaqJSLGdjukw7GX czRkrLMo6xN2g6DyHPV7fzRQaORmso7TZRZo9K02d0zg5z6jnINPL9WX ljjcWw==
+.					      86400 IN SOA	a.root-servers.net. nstld.verisign-grs.com. 2026122201 1800 900 604800 86400
+.					      86400 IN RRSIG	SOA 8 0 86400 20270104140000 20261222130000 8763 . MXL5wLxFYGEHWtgi5Fwe/4IyI+S/bLch7LwDVnh/bbiXZ5J0V/BAz6Ns LV/zTWq7TyLW13k40Mqc/jLW9G1s8ysGu8p6UFHOLviWj9KSY00p0tiT RaPR/4iGU7AgBG5syoivft74D4jSzq8Tcm3S5OMhphWD8qf9ykCzdC4a xz2fpkvQ8A+Bmd65HW/ThHfbiFQ1aYq3a3NiGJTZZGui6Agz6MiiTNaK XJHu10/oJO8Z9nIEcE0BW0y7GHXKYbxNxQANCPT4oZjRMA9jsh0gNK9z Oca1WTAZJQ0JpVdlyPdnVk/8bt+O4SdSPJbYFg3vyIs5qpOAveqle/Zv 2OPlQQ==
 .					      518400 IN	NS	a.root-servers.net.
 .					      518400 IN	NS	b.root-servers.net.
 .					      518400 IN	NS	c.root-servers.net.
@@ -15,11 +15,11 @@
 .					      518400 IN	NS	m.root-servers.net.
 .					      86400 IN NSEC	aaa. NS SOA RRSIG NSEC DNSKEY ZONEMD
 .					      172800 IN	DNSKEY	256 3 8 AwEAAcorNxNc9t0ue1ZenPjVMRujlQ2YLBJ0pR/4XMjHby9vr03cRxFS KnWpxeg5PL384D9VeqdS1bjrGyTsHtoagzI3NiXFd8sjHMOnZxu5pp/+ UBIg7tasYgVMMdUiM1Yu/c+t30d1Qw/v6NYLNnOnywTu6HuUh7Y1sZRq /GZcrxLENXHQoyKpOrOr8R3+qd6wK69IKB80ZBZtkX9rdEqKJk+yYXjE ZzZ0zkAFthmNgCreAoU9PVlU66dyOsaLjf3wKUlUm9SNOKs+tK6LuSmR bK6+1T/tPaRaMBSEuv2G6vXfnJ1uyMbGvtpRn/YDcvTjrp6DzE6XyF44 QdwJ3oKx4ek=
-.					      172800 IN	DNSKEY	256 3 8 AwEAAdKjcQagkPSqWkoMEK3XX3zXLTZLKvsad8uC+LbAsT/MuGIay6hm 7xfp+yFI0abkuOk8/GtTsou0l7Dt4iK1tt306Ap7e94UW6+hrVg+TAxU lrwGKVgcaXdIaRkgbqiX5oj8S/4db2SS8XTI6LPlTJ9GKgNKCFCH69Uh i7cLvX12BRN5ua5YDa49SuO5y8Je+e5g7RSyFmTS5Erht++elGHm/Fog qKpDbvneklr3rpjstqkhcn7uGn8ZSMoZbqxlfTM3bzx6sx6TZPs3NuXL /dJLC01iy55Xh10pyhosMi+/VC645Q0ytfODzCftnS/05ei2rKKdqS7N sdzupojWcRE=
 .					      172800 IN	DNSKEY	257 3 8 AwEAAaz/tAm8yTn4Mfeh5eyI96WSVexTBAvkMgJzkKTOiW1vkIbzxeF3 +/4RgWOq7HrxRixHlFlExOLAJr5emLvN7SWXgnLh4+B5xQlNVz8Og8kv ArMtNROxVQuCaSnIDdD5LKyWbRd2n9WGe2R8PzgCmr3EgVLrjyBxWezF 0jLHwVN8efS3rCj/EWgvIWgb9tarpVUDK/b58Da+sqqls3eNbuv7pr+e oZG+SrDK6nWeL3c6H5Apxz7LjVc1uTIdsIXxuOLYA4/ilBmSVIzuDWfd RUfhHdY6+cn8HFRm+2hM8AnXGXws9555KrUB5qihylGa8subX2Nn6UwN R1AkUTV74bU=
 .					      172800 IN	DNSKEY	257 3 8 AwEAAa96jeuknZlaeSrvyAJj6ZHv28hhOKkx3rLGXVaC6rXTsDc449/c idltpkyGwCJNnOAlFNKF2jBosZBU5eeHspaQWOmOElZsjICMQMC3aeHb GiShvZsx4wMYSjH8e7Vrhbu6irwCzVBApESjbUdpWWmEnhathWu1jo+s iFUiRAAxm9qyJNg/wOZqqzL/dL/q8PkcRU5oUKEpUge71M3ej2/7CPqp dVwuMoTvoB+ZOT4YeGyxMvHmbrxlFzGOHOijtzN+u1TQNatX2XBuzZNQ 1K+s2CXkPIZo7s6JgZyvaBevYtxPvYLw4z9mR7K2vaF18UYH9Z9GNUUe ayffKC73PYc=
+.					      172800 IN	DNSKEY	256 3 8 AwEAAdKjcQagkPSqWkoMEK3XX3zXLTZLKvsad8uC+LbAsT/MuGIay6hm 7xfp+yFI0abkuOk8/GtTsou0l7Dt4iK1tt306Ap7e94UW6+hrVg+TAxU lrwGKVgcaXdIaRkgbqiX5oj8S/4db2SS8XTI6LPlTJ9GKgNKCFCH69Uh i7cLvX12BRN5ua5YDa49SuO5y8Je+e5g7RSyFmTS5Erht++elGHm/Fog qKpDbvneklr3rpjstqkhcn7uGn8ZSMoZbqxlfTM3bzx6sx6TZPs3NuXL /dJLC01iy55Xh10pyhosMi+/VC645Q0ytfODzCftnS/05ei2rKKdqS7N sdzupojWcRE=
 .					      172800 IN	RRSIG	DNSKEY 8 0 172800 20270110000000 20261220000000 38696 . blbFgCiQ670PE9SKwoaYMarGClb7toPQVqZzXNOR7BauN9ZmWhIYX6VN gVm4pTj9wTpO7C+RFk/+T4KYVeRGJym9px9y20PKxnjqDyMe8kW2P+5X pn8mOqoPJiXkx+y64m5ESvSp5QrrmsaNc8WG7xOIjyQ56mtX/QNTaaxU hzxCNq+0TJkbSpira5IhkfGPqQ1E0IeZTSC9mOEKksiDmzMD5D+csUYT XmVxYc3yYh2FvIjR60+OcnZjfFDZUjoGhHI2BLfolwTfEX7ncNDjgXSf O6g3qQp5KYghPWZrvqPxbhovsGnpOiS9Lii3x+MNSC/pQVOedwcHfP5h zT9uaQ==
-.					      86400 IN ZONEMD	2026122200 1 1 D352BDFCCAE28574A92B27E562A2F33B924003D2809C20985ED4D2C5 CBC2C00ECB11ADF4958CC6DF3B2EFDE94A27268B
+.					      86400 IN ZONEMD	2026122201 1 1 987EAEAE7CBDEF9911AA0DBB96C84724A9E413BA61E7A08977031415 F0343616A6D88B0A409A72A166889440967DB7E4
 aaa.					      172800 IN	NS	a.nic.aaa.
 aaa.					      172800 IN	NS	b.nic.aaa.
 aaa.					      172800 IN	NS	c.nic.aaa.
@@ -508,8 +508,8 @@ aig.					      172800 IN	NS	c.nic.aig.
 aig.					      172800 IN	NS	ns1.dns.nic.aig.
 aig.					      172800 IN	NS	ns2.dns.nic.aig.
 aig.					      172800 IN	NS	ns3.dns.nic.aig.
-aig.					      86400 IN DS	4390 13 2 32F53976D7B99840C0DDB24D5478A60FD7889BCE778DD6B0409D8312 8D0A973C
 aig.					      86400 IN DS	15685 8 2 572786514068659A43816CEF2D3774DB47DEC4783A3133F6BD7D63D0 A37DCCA1
+aig.					      86400 IN DS	4390 13 2 32F53976D7B99840C0DDB24D5478A60FD7889BCE778DD6B0409D8312 8D0A973C
 aig.					      86400 IN NSEC	airbus. NS DS RRSIG NSEC
 a.nic.aig.				      172800 IN	A	37.209.192.9
 a.nic.aig.				      172800 IN	AAAA	2001:dcd:1::9
@@ -819,8 +819,8 @@ amica.					      172800 IN	NS	c.nic.amica.
 amica.					      172800 IN	NS	ns1.dns.nic.amica.
 amica.					      172800 IN	NS	ns2.dns.nic.amica.
 amica.					      172800 IN	NS	ns3.dns.nic.amica.
-amica.					      86400 IN DS	20663 13 2 5E4BFCD2FC6BDFF0EC82AB9FA2845F187CAC00F327537D36FB83B7B2 978F4162
 amica.					      86400 IN DS	37714 8 2 D2D98DD38D76B5819CD3079B1772EA5370F5CD0843CD53AF0569985C 6D92599F
+amica.					      86400 IN DS	20663 13 2 5E4BFCD2FC6BDFF0EC82AB9FA2845F187CAC00F327537D36FB83B7B2 978F4162
 amica.					      86400 IN NSEC	amsterdam. NS DS RRSIG NSEC
 a.nic.amica.				      172800 IN	A	37.209.192.9
 a.nic.amica.				      172800 IN	AAAA	2001:dcd:1::9
@@ -2041,8 +2041,8 @@ bharti.					      172800 IN	NS	c.nic.bharti.
 bharti.					      172800 IN	NS	x.nic.bharti.
 bharti.					      172800 IN	NS	y.nic.bharti.
 bharti.					      172800 IN	NS	z.nic.bharti.
-bharti.					      86400 IN DS	39167 13 2 317784C1705591A86BE6EAF90A125E6EE4675D1BBB38559A2DB53009 2F886BCA
 bharti.					      86400 IN DS	44461 8 2 C75A41DDA300752C5772D66A6022FCB9FD51D94ECC9D42DC8DB4C4F8 5521B0D7
+bharti.					      86400 IN DS	39167 13 2 317784C1705591A86BE6EAF90A125E6EE4675D1BBB38559A2DB53009 2F886BCA
 bharti.					      86400 IN NSEC	bi. NS DS RRSIG NSEC
 a.nic.bharti.				      172800 IN	A	37.209.192.9
 a.nic.bharti.				      172800 IN	AAAA	2001:dcd:1::9
@@ -2837,8 +2837,8 @@ buzz.					      172800 IN	NS	c.nic.buzz.
 buzz.					      172800 IN	NS	ns1.dns.nic.buzz.
 buzz.					      172800 IN	NS	ns2.dns.nic.buzz.
 buzz.					      172800 IN	NS	ns3.dns.nic.buzz.
-buzz.					      86400 IN DS	13643 13 2 896A171B1427913A8844E66D87E729DAA7D84B32CC0D41A9596FADE8 2E41C1ED
 buzz.					      86400 IN DS	60340 8 2 FBA59E35952704AE0656BC122AEC20528C8D49600E314E8BDF0AE00C E8C336B7
+buzz.					      86400 IN DS	13643 13 2 896A171B1427913A8844E66D87E729DAA7D84B32CC0D41A9596FADE8 2E41C1ED
 buzz.					      86400 IN NSEC	bv. NS DS RRSIG NSEC
 a.nic.buzz.				      172800 IN	A	37.209.192.10
 a.nic.buzz.				      172800 IN	AAAA	2001:dcd:1::10
@@ -3098,8 +3098,8 @@ capitalone.				      172800 IN	NS	c.nic.capitalone.
 capitalone.				      172800 IN	NS	x.nic.capitalone.
 capitalone.				      172800 IN	NS	y.nic.capitalone.
 capitalone.				      172800 IN	NS	z.nic.capitalone.
-capitalone.				      86400 IN DS	8258 13 2 0D5A3D6331BF2D4F6504090FA1B795BA29C5CD893191E28AB0EBA6D5 2C5DB68C
 capitalone.				      86400 IN DS	35674 8 2 18A369B6CA7ECD8C34858091E85C169D7D7DF070B019A714E8928F64 89ED4985
+capitalone.				      86400 IN DS	8258 13 2 0D5A3D6331BF2D4F6504090FA1B795BA29C5CD893191E28AB0EBA6D5 2C5DB68C
 capitalone.				      86400 IN NSEC	car. NS DS RRSIG NSEC
 a.nic.capitalone.			      172800 IN	A	37.209.192.9
 a.nic.capitalone.			      172800 IN	AAAA	2001:dcd:1::9
@@ -3377,8 +3377,8 @@ cba.					      172800 IN	NS	c.nic.cba.
 cba.					      172800 IN	NS	x.nic.cba.
 cba.					      172800 IN	NS	y.nic.cba.
 cba.					      172800 IN	NS	z.nic.cba.
-cba.					      86400 IN DS	8578 13 2 444813BF8B96B5FD1367F8FE0516D8BB8EC42008ED1E4FA91D9AC479 5560AFC6
 cba.					      86400 IN DS	31729 8 2 84871955BC863E5911B72369B1D1EB75FF087A8093EDB4BA4BFB48F9 5813C034
+cba.					      86400 IN DS	8578 13 2 444813BF8B96B5FD1367F8FE0516D8BB8EC42008ED1E4FA91D9AC479 5560AFC6
 cba.					      86400 IN NSEC	cbn. NS DS RRSIG NSEC
 a.nic.cba.				      172800 IN	A	37.209.192.9
 a.nic.cba.				      172800 IN	AAAA	2001:dcd:1::9
@@ -4192,8 +4192,8 @@ d.nic.college.				      172800 IN	AAAA	2a04:2b00:13ff::44
 cologne.				      172800 IN	NS	dns.ryce-rsp.com.
 cologne.				      172800 IN	NS	ns1.dns.business.
 cologne.				      172800 IN	NS	ns1.ryce-rsp.com.
-cologne.				      86400 IN DS	19897 13 2 F7241BADF2529107E2B68B87FDB43F3575D52BE5BC3A054EE465B43D 96084E14
 cologne.				      86400 IN DS	38647 8 2 8D75A1C8E3B04BB3C4D2806B075284BA997383C9A7F9DB67499D85D8 E600D235
+cologne.				      86400 IN DS	19897 13 2 F7241BADF2529107E2B68B87FDB43F3575D52BE5BC3A054EE465B43D 96084E14
 cologne.				      86400 IN NSEC	com. NS DS RRSIG NSEC
 com.					      172800 IN	NS	a.gtld-servers.net.
 com.					      172800 IN	NS	b.gtld-servers.net.
@@ -5646,8 +5646,8 @@ ns6.dns.nic.dupont.			      172800 IN	AAAA	2610:a1:1076::34
 durban.					      172800 IN	NS	ns2.dns.net.za.
 durban.					      172800 IN	NS	ns4.dns.net.za.
 durban.					      172800 IN	NS	coza1.dnsnode.net.
-durban.					      86400 IN DS	50324 13 2 4F83B7317D5F08F149031C7A91DCBA89056F2AF80AF49F869744ED0D FD5F81C7
 durban.					      86400 IN DS	62936 8 2 12F972C27BF0E22F2C4740BF8A4769D7113ED0BEFF1CF79C070AF070 203F81A1
+durban.					      86400 IN DS	50324 13 2 4F83B7317D5F08F149031C7A91DCBA89056F2AF80AF49F869744ED0D FD5F81C7
 durban.					      86400 IN NSEC	dvag. NS DS RRSIG NSEC
 dvag.					      172800 IN	NS	a.nic.dvag.
 dvag.					      172800 IN	NS	b.nic.dvag.
@@ -5937,8 +5937,8 @@ epson.					      172800 IN	NS	a.gmoregistry.net.
 epson.					      172800 IN	NS	b.gmoregistry.net.
 epson.					      172800 IN	NS	k.gmoregistry.net.
 epson.					      172800 IN	NS	l.gmoregistry.net.
-epson.					      86400 IN DS	18584 8 2 C1CB240D872F5F5D5B95C6C50B6DF831554CBDF7E3C43DD6AB1E4763 D9D41EE0
 epson.					      86400 IN DS	61387 8 2 9183DE01E842231D1F1F951DE9B25C160DFDDBAB7411AADFC6FA6976 4B7D44E2
+epson.					      86400 IN DS	18584 8 2 C1CB240D872F5F5D5B95C6C50B6DF831554CBDF7E3C43DD6AB1E4763 D9D41EE0
 epson.					      86400 IN NSEC	equipment. NS DS RRSIG NSEC
 equipment.				      172800 IN	NS	v0n0.nic.equipment.
 equipment.				      172800 IN	NS	v0n1.nic.equipment.
@@ -7165,8 +7165,8 @@ fujitsu.				      172800 IN	NS	a.gmoregistry.net.
 fujitsu.				      172800 IN	NS	b.gmoregistry.net.
 fujitsu.				      172800 IN	NS	k.gmoregistry.net.
 fujitsu.				      172800 IN	NS	l.gmoregistry.net.
-fujitsu.				      86400 IN DS	6851 8 2 24FD1EF928454C40AFE728E1EC36AD9518190B6C40F5CC5A4E99B3FD 458F3C52
 fujitsu.				      86400 IN DS	38612 8 2 B04465DAFDF63B8C89EF0BAEFD4C6E602C6AC778794F8F196941169B A669DB4B
+fujitsu.				      86400 IN DS	6851 8 2 24FD1EF928454C40AFE728E1EC36AD9518190B6C40F5CC5A4E99B3FD 458F3C52
 fujitsu.				      86400 IN NSEC	fun. NS DS RRSIG NSEC
 fun.					      172800 IN	NS	ns01.trs-dns.com.
 fun.					      172800 IN	NS	ns01.trs-dns.net.
@@ -7720,8 +7720,8 @@ gmo.					      172800 IN	NS	a.gmoregistry.net.
 gmo.					      172800 IN	NS	b.gmoregistry.net.
 gmo.					      172800 IN	NS	k.gmoregistry.net.
 gmo.					      172800 IN	NS	l.gmoregistry.net.
-gmo.					      86400 IN DS	26314 8 2 AE58D2EB31A1839D16D8A9E6A2BB70231178FA4B985DF863CA461EE8 94A70815
 gmo.					      86400 IN DS	44245 8 2 A4CD5D4FC4B18DC7162E94A9F9AC801AD4E67A5DB3048691BEE28E4F 2CC7666B
+gmo.					      86400 IN DS	26314 8 2 AE58D2EB31A1839D16D8A9E6A2BB70231178FA4B985DF863CA461EE8 94A70815
 gmo.					      86400 IN NSEC	gmx. NS DS RRSIG NSEC
 gmx.					      172800 IN	NS	anycast9.irondns.net.
 gmx.					      172800 IN	NS	anycast10.irondns.net.
@@ -7790,8 +7790,8 @@ goldpoint.				      172800 IN	NS	a.gmoregistry.net.
 goldpoint.				      172800 IN	NS	b.gmoregistry.net.
 goldpoint.				      172800 IN	NS	k.gmoregistry.net.
 goldpoint.				      172800 IN	NS	l.gmoregistry.net.
-goldpoint.				      86400 IN DS	40045 8 2 ED9B49396FD8663E587195A800F3AAB0CA70F74B2171C1F684AF3976 0EF3A591
 goldpoint.				      86400 IN DS	44254 8 2 B83DB888A853C9309A732E6AE3FDBB3FFAEE325641B4F2F33EF6A4C4 68AC206C
+goldpoint.				      86400 IN DS	40045 8 2 ED9B49396FD8663E587195A800F3AAB0CA70F74B2171C1F684AF3976 0EF3A591
 goldpoint.				      86400 IN NSEC	golf. NS DS RRSIG NSEC
 golf.					      172800 IN	NS	v0n0.nic.golf.
 golf.					      172800 IN	NS	v0n1.nic.golf.
@@ -8589,8 +8589,8 @@ honda.					      172800 IN	NS	a.gmoregistry.net.
 honda.					      172800 IN	NS	b.gmoregistry.net.
 honda.					      172800 IN	NS	k.gmoregistry.net.
 honda.					      172800 IN	NS	l.gmoregistry.net.
-honda.					      86400 IN DS	23140 8 2 A3F0E8FC05314FA0724C8668E43AF842680BBFC5EED1BA23D6EAD4FC 21B2F360
 honda.					      86400 IN DS	25744 8 2 4214B1E2FFB881035440B32CB3C90675E1051A23AB5424FC07111EB9 17643338
+honda.					      86400 IN DS	23140 8 2 A3F0E8FC05314FA0724C8668E43AF842680BBFC5EED1BA23D6EAD4FC 21B2F360
 honda.					      86400 IN NSEC	horse. NS DS RRSIG NSEC
 horse.					      172800 IN	NS	a.nic.horse.
 horse.					      172800 IN	NS	b.nic.horse.
@@ -8851,8 +8851,8 @@ hyundai.				      172800 IN	NS	a.gmoregistry.net.
 hyundai.				      172800 IN	NS	b.gmoregistry.net.
 hyundai.				      172800 IN	NS	k.gmoregistry.net.
 hyundai.				      172800 IN	NS	l.gmoregistry.net.
-hyundai.				      86400 IN DS	13940 8 2 F7C1B389D1011102A40BB45E38953C5BED8E31F360DF791F5B629ECE 934DC7F7
 hyundai.				      86400 IN DS	48091 8 2 D4178E0BD6EF00A383544DA7D1856CB37034C64A64CF70D1E08D67BB 9EE2E3B2
+hyundai.				      86400 IN DS	13940 8 2 F7C1B389D1011102A40BB45E38953C5BED8E31F360DF791F5B629ECE 934DC7F7
 hyundai.				      86400 IN NSEC	ibm. NS DS RRSIG NSEC
 ibm.					      172800 IN	NS	a.nic.ibm.
 ibm.					      172800 IN	NS	b.nic.ibm.
@@ -9158,8 +9158,8 @@ infiniti.				      172800 IN	NS	a.gmoregistry.net.
 infiniti.				      172800 IN	NS	b.gmoregistry.net.
 infiniti.				      172800 IN	NS	k.gmoregistry.net.
 infiniti.				      172800 IN	NS	l.gmoregistry.net.
-infiniti.				      86400 IN DS	26860 8 2 95AA1363E130DDA260F7CEB07D6DAB903D072F9AADCD15D10705E3AF 3C119E78
 infiniti.				      86400 IN DS	54241 8 2 4BA4A2E65269A0D1E93C17C160C744302700307D21C67889B9ABAC72 644C5227
+infiniti.				      86400 IN DS	26860 8 2 95AA1363E130DDA260F7CEB07D6DAB903D072F9AADCD15D10705E3AF 3C119E78
 infiniti.				      86400 IN NSEC	info. NS DS RRSIG NSEC
 info.					      172800 IN	NS	a0.info.afilias-nst.info.
 info.					      172800 IN	NS	a2.info.afilias-nst.info.
@@ -10125,8 +10125,8 @@ pch.nic.kn.				      172800 IN	AAAA	2001:500:14:6109:ad::1
 koeln.					      172800 IN	NS	dns.ryce-rsp.com.
 koeln.					      172800 IN	NS	ns1.dns.business.
 koeln.					      172800 IN	NS	ns1.ryce-rsp.com.
-koeln.					      86400 IN DS	30194 13 2 119E87702898886C01C1723D48A620F99BD93126623958F48EAC0D86 7D0FE976
 koeln.					      86400 IN DS	38539 8 2 3D58791C3BCCF61D15649D4D6A7B686B7CDF411DBE4AF145ECE40FED 88EBCBCF
+koeln.					      86400 IN DS	30194 13 2 119E87702898886C01C1723D48A620F99BD93126623958F48EAC0D86 7D0FE976
 koeln.					      86400 IN NSEC	komatsu. NS DS RRSIG NSEC
 komatsu.				      172800 IN	NS	a.gmoregistry.net.
 komatsu.				      172800 IN	NS	b.gmoregistry.net.
@@ -10280,8 +10280,8 @@ kyoto.					      172800 IN	NS	a.gmoregistry.net.
 kyoto.					      172800 IN	NS	b.gmoregistry.net.
 kyoto.					      172800 IN	NS	k.gmoregistry.net.
 kyoto.					      172800 IN	NS	l.gmoregistry.net.
-kyoto.					      86400 IN DS	7865 8 2 4F76B0ECE682848D8A9861B536C6687BAC5B6A7D1175E5231C07B7F5 1B8E2184
 kyoto.					      86400 IN DS	36767 8 2 E5237B981FA00A1F097E791E68F746F2596B7B111F07A2F824C265F9 8AE5D861
+kyoto.					      86400 IN DS	7865 8 2 4F76B0ECE682848D8A9861B536C6687BAC5B6A7D1175E5231C07B7F5 1B8E2184
 kyoto.					      86400 IN NSEC	kz. NS DS RRSIG NSEC
 kz.					      172800 IN	NS	ns.nic.kz.
 kz.					      172800 IN	NS	ns1.nic.kz.
@@ -10619,8 +10619,8 @@ lexus.					      172800 IN	NS	a.gmoregistry.net.
 lexus.					      172800 IN	NS	b.gmoregistry.net.
 lexus.					      172800 IN	NS	k.gmoregistry.net.
 lexus.					      172800 IN	NS	l.gmoregistry.net.
-lexus.					      86400 IN DS	13324 8 2 86C01BEBCC4253E80C11C0FE28A26880586B19910FDEAA891094409B 350890F4
 lexus.					      86400 IN DS	59681 8 2 5E836746A8E2E867C1EB27292293F5AF3E849C0B5F2462C86FFA9EE8 5668348D
+lexus.					      86400 IN DS	13324 8 2 86C01BEBCC4253E80C11C0FE28A26880586B19910FDEAA891094409B 350890F4
 lexus.					      86400 IN NSEC	lgbt. NS DS RRSIG NSEC
 lgbt.					      172800 IN	NS	a0.nic.lgbt.
 lgbt.					      172800 IN	NS	a2.nic.lgbt.
@@ -11107,8 +11107,8 @@ lt.					      172800 IN	NS	b.tld.lt.
 lt.					      172800 IN	NS	d.tld.lt.
 lt.					      172800 IN	NS	e.tld.lt.
 lt.					      172800 IN	NS	f.tld.lt.
-lt.					      172800 IN	NS	n.tld.lt.
 lt.					      172800 IN	NS	r.tld.lt.
+lt.					      172800 IN	NS	n.tld.lt.
 lt.					      86400 IN DS	1765 13 2 CD9C628A13B8D780E3E2FB66EF6252F1127412D33C54D582E16C74A8 6FAECB17
 lt.					      86400 IN NSEC	ltd. NS DS RRSIG NSEC
 a.tld.lt.				      172800 IN	A	185.150.40.131
@@ -11866,8 +11866,8 @@ mitsubishi.				      172800 IN	NS	a.gmoregistry.net.
 mitsubishi.				      172800 IN	NS	b.gmoregistry.net.
 mitsubishi.				      172800 IN	NS	k.gmoregistry.net.
 mitsubishi.				      172800 IN	NS	l.gmoregistry.net.
-mitsubishi.				      86400 IN DS	7861 8 2 B35F40A176F9AAA86CF0E54D6DB5FD81B93AD542C25C934877E51D5E E5BCB566
 mitsubishi.				      86400 IN DS	45959 8 2 1E5BC196FD959FBEFB2CBD681475BE0FF1DE7FBD074B2CE338894EC2 B011C0DC
+mitsubishi.				      86400 IN DS	7861 8 2 B35F40A176F9AAA86CF0E54D6DB5FD81B93AD542C25C934877E51D5E E5BCB566
 mitsubishi.				      86400 IN NSEC	mk. NS DS RRSIG NSEC
 mk.					      172800 IN	NS	b.dns.si.
 mk.					      172800 IN	NS	mk-e.ns.nic.cz.
@@ -13104,8 +13104,8 @@ nico.					      172800 IN	NS	a.gmoregistry.net.
 nico.					      172800 IN	NS	b.gmoregistry.net.
 nico.					      172800 IN	NS	k.gmoregistry.net.
 nico.					      172800 IN	NS	l.gmoregistry.net.
-nico.					      86400 IN DS	36689 8 2 AF9B8398407F484C2CBA93D5A48EEFFB98A9F75693EB82EAB895A824 6812A0CA
 nico.					      86400 IN DS	48460 8 2 3F35A47BF0B6846B18A619300C133843DE302C9606273A21A965F49D A2F23E0A
+nico.					      86400 IN DS	36689 8 2 AF9B8398407F484C2CBA93D5A48EEFFB98A9F75693EB82EAB895A824 6812A0CA
 nico.					      86400 IN NSEC	nike. NS DS RRSIG NSEC
 nike.					      172800 IN	NS	a.nic.nike.
 nike.					      172800 IN	NS	b.nic.nike.
@@ -13330,8 +13330,8 @@ nra.					      172800 IN	NS	a0.nic.nra.
 nra.					      172800 IN	NS	a2.nic.nra.
 nra.					      172800 IN	NS	b0.nic.nra.
 nra.					      172800 IN	NS	c0.nic.nra.
-nra.					      86400 IN DS	11134 8 2 F70103E80A0A1D9E29CCBFFB9B8F9AB0939253F28760787180AD3012 3721CD7B
 nra.					      86400 IN DS	44089 8 2 C9CE8FB22E6E9EAA566D79696115FC26158BE3F19C520DE9490748BE 01982F4D
+nra.					      86400 IN DS	11134 8 2 F70103E80A0A1D9E29CCBFFB9B8F9AB0939253F28760787180AD3012 3721CD7B
 nra.					      86400 IN NSEC	nrw. NS DS RRSIG NSEC
 a0.nic.nra.				      172800 IN	A	65.22.240.25
 a0.nic.nra.				      172800 IN	AAAA	2a01:8840:ea::25
@@ -13495,8 +13495,8 @@ okinawa.				      172800 IN	NS	a.gmoregistry.net.
 okinawa.				      172800 IN	NS	b.gmoregistry.net.
 okinawa.				      172800 IN	NS	k.gmoregistry.net.
 okinawa.				      172800 IN	NS	l.gmoregistry.net.
-okinawa.				      86400 IN DS	29000 8 2 7AF5EB1043BE14FD1F38F5BDEB1A42A90F2D253202EACF6303CBD457 768A017F
 okinawa.				      86400 IN DS	33736 8 2 ED3CF17EF5286EE0AF90213FD802871A672213FECE32038557DD2A03 75A2E6C2
+okinawa.				      86400 IN DS	29000 8 2 7AF5EB1043BE14FD1F38F5BDEB1A42A90F2D253202EACF6303CBD457 768A017F
 okinawa.				      86400 IN NSEC	olayan. NS DS RRSIG NSEC
 olayan.					      172800 IN	NS	a.nic.olayan.
 olayan.					      172800 IN	NS	b.nic.olayan.
@@ -13870,8 +13870,8 @@ panasonic.				      172800 IN	NS	a.gmoregistry.net.
 panasonic.				      172800 IN	NS	b.gmoregistry.net.
 panasonic.				      172800 IN	NS	k.gmoregistry.net.
 panasonic.				      172800 IN	NS	l.gmoregistry.net.
-panasonic.				      86400 IN DS	25979 8 2 9B36378C3785023963D0E86130DD4429586427036C7D8D5B2ED8829B DAB59F31
 panasonic.				      86400 IN DS	45016 8 2 A4B88BFB2B883FDF8CA5630562061FD5D7979F203962D1F4C5A0C9D7 9C4D3AFF
+panasonic.				      86400 IN DS	25979 8 2 9B36378C3785023963D0E86130DD4429586427036C7D8D5B2ED8829B DAB59F31
 panasonic.				      86400 IN NSEC	paris. NS DS RRSIG NSEC
 paris.					      172800 IN	NS	d.nic.fr.
 paris.					      172800 IN	NS	f.ext.nic.fr.
@@ -14433,8 +14433,8 @@ playstation.				      172800 IN	NS	a.gmoregistry.net.
 playstation.				      172800 IN	NS	b.gmoregistry.net.
 playstation.				      172800 IN	NS	k.gmoregistry.net.
 playstation.				      172800 IN	NS	l.gmoregistry.net.
-playstation.				      86400 IN DS	21892 8 2 6934A8E61120FE79A3B3C3E451C20C5B3C998D74D827CCD0651E45D6 1BA61DE6
 playstation.				      86400 IN DS	32839 8 2 A730646C6D6A5E9AD966881EEA96E688600D163A409AE2BFE3A33BDB C780211A
+playstation.				      86400 IN DS	21892 8 2 6934A8E61120FE79A3B3C3E451C20C5B3C998D74D827CCD0651E45D6 1BA61DE6
 playstation.				      86400 IN NSEC	plumbing. NS DS RRSIG NSEC
 plumbing.				      172800 IN	NS	v0n0.nic.plumbing.
 plumbing.				      172800 IN	NS	v0n1.nic.plumbing.
@@ -15738,8 +15738,8 @@ ryukyu.					      172800 IN	NS	a.gmoregistry.net.
 ryukyu.					      172800 IN	NS	b.gmoregistry.net.
 ryukyu.					      172800 IN	NS	k.gmoregistry.net.
 ryukyu.					      172800 IN	NS	l.gmoregistry.net.
-ryukyu.					      86400 IN DS	45067 8 2 61075AFDEC02ED176E3F8F76A2141E8A4DDF9F1BECE6B41252715280 3359CF38
 ryukyu.					      86400 IN DS	52505 8 2 A19F9645F1832C3A1550F695DBA8F68E26DAA32BE47967F71B29A4A8 65D834B8
+ryukyu.					      86400 IN DS	45067 8 2 61075AFDEC02ED176E3F8F76A2141E8A4DDF9F1BECE6B41252715280 3359CF38
 ryukyu.					      86400 IN NSEC	sa. NS DS RRSIG NSEC
 sa.					      172800 IN	NS	c1.dns.sa.
 sa.					      172800 IN	NS	c2.dns.sa.
@@ -16629,8 +16629,8 @@ shop.					      172800 IN	NS	a.gmoregistry.net.
 shop.					      172800 IN	NS	b.gmoregistry.net.
 shop.					      172800 IN	NS	k.gmoregistry.net.
 shop.					      172800 IN	NS	l.gmoregistry.net.
-shop.					      86400 IN DS	24784 8 2 4E691CDDC15A790793DFE203F5C5E0C961818CE779556CC767A2A491 D013300C
 shop.					      86400 IN DS	50701 8 2 30F44F9E79F1119AEBED349D3EC34F7AEDD83A58F1E706D8303C3BBF E83BC7EC
+shop.					      86400 IN DS	24784 8 2 4E691CDDC15A790793DFE203F5C5E0C961818CE779556CC767A2A491 D013300C
 shop.					      86400 IN NSEC	shopping. NS DS RRSIG NSEC
 shopping.				      172800 IN	NS	v0n0.nic.shopping.
 shopping.				      172800 IN	NS	v0n1.nic.shopping.
@@ -17086,8 +17086,8 @@ sony.					      172800 IN	NS	a.gmoregistry.net.
 sony.					      172800 IN	NS	b.gmoregistry.net.
 sony.					      172800 IN	NS	k.gmoregistry.net.
 sony.					      172800 IN	NS	l.gmoregistry.net.
-sony.					      86400 IN DS	20305 8 2 F89FB0BCF8226BA577B1D54F6BF8169296394FECD6571AF46BE0CA17 1EF8ADF6
 sony.					      86400 IN DS	31580 8 2 F783850C3C82680A57C926B79098EE5DE999772DCF6745A56FCAB20C E9330DE5
+sony.					      86400 IN DS	20305 8 2 F89FB0BCF8226BA577B1D54F6BF8169296394FECD6571AF46BE0CA17 1EF8ADF6
 sony.					      86400 IN NSEC	soy. NS DS RRSIG NSEC
 soy.					      172800 IN	NS	ns-tld1.charlestonroadregistry.com.
 soy.					      172800 IN	NS	ns-tld2.charlestonroadregistry.com.
@@ -17547,8 +17547,8 @@ suzuki.					      172800 IN	NS	a.gmoregistry.net.
 suzuki.					      172800 IN	NS	b.gmoregistry.net.
 suzuki.					      172800 IN	NS	k.gmoregistry.net.
 suzuki.					      172800 IN	NS	l.gmoregistry.net.
-suzuki.					      86400 IN DS	32594 8 2 DCF29E65AB64AD5D8170C46B5E8A7965787CB62D5A3FE0B5BBBBEED6 5C9F4572
 suzuki.					      86400 IN DS	33941 8 2 DC04EAAE9D4E306EEC2A2D1EBD1F146B8E555FF28E0924EE22E36555 AC44C386
+suzuki.					      86400 IN DS	32594 8 2 DCF29E65AB64AD5D8170C46B5E8A7965787CB62D5A3FE0B5BBBBEED6 5C9F4572
 suzuki.					      86400 IN NSEC	sv. NS DS RRSIG NSEC
 sv.					      172800 IN	NS	a.lactld.org.
 sv.					      172800 IN	NS	p.ns.sv.
@@ -18202,8 +18202,8 @@ v2n1.nic.tires.				      172800 IN	AAAA	2a01:8840:f7::64
 tirol.					      172800 IN	NS	dns.ryce-rsp.com.
 tirol.					      172800 IN	NS	ns1.dns.business.
 tirol.					      172800 IN	NS	ns1.ryce-rsp.com.
-tirol.					      86400 IN DS	21149 13 2 63E47E8623483F1DA9A574D45B28B928D33DC8437875F5DBF7CCBE9D 7396CC47
 tirol.					      86400 IN DS	52354 8 2 C69A3D977E6DFBEB38EA5627C10CFBD818C97A111EF0C24D1C6E21B9 484846FB
+tirol.					      86400 IN DS	21149 13 2 63E47E8623483F1DA9A574D45B28B928D33DC8437875F5DBF7CCBE9D 7396CC47
 tirol.					      86400 IN NSEC	tj. NS DS RRSIG NSEC
 tj.					      172800 IN	NS	tj.cctld.authdns.ripe.net.
 tj.					      172800 IN	NS	ns1.nic.tj.
@@ -18368,8 +18368,8 @@ tokyo.					      172800 IN	NS	a.gmoregistry.net.
 tokyo.					      172800 IN	NS	b.gmoregistry.net.
 tokyo.					      172800 IN	NS	k.gmoregistry.net.
 tokyo.					      172800 IN	NS	l.gmoregistry.net.
-tokyo.					      86400 IN DS	21584 8 2 D034FD60135AFEAAFE5596AE3AA7549E4D1268EDA64709D98150F62F 09FC6704
 tokyo.					      86400 IN DS	34775 8 2 009538D854DC2B09A147C657B496A8CD5151BC2FBADD83CF0C322F62 5FA5A7CE
+tokyo.					      86400 IN DS	21584 8 2 D034FD60135AFEAAFE5596AE3AA7549E4D1268EDA64709D98150F62F 09FC6704
 tokyo.					      86400 IN NSEC	tools. NS DS RRSIG NSEC
 tools.					      172800 IN	NS	v0n0.nic.tools.
 tools.					      172800 IN	NS	v0n1.nic.tools.
@@ -18412,8 +18412,8 @@ toshiba.				      172800 IN	NS	a.gmoregistry.net.
 toshiba.				      172800 IN	NS	b.gmoregistry.net.
 toshiba.				      172800 IN	NS	k.gmoregistry.net.
 toshiba.				      172800 IN	NS	l.gmoregistry.net.
-toshiba.				      86400 IN DS	31999 8 2 A1EB30FD728A2745CDB58059227A37022046E693AAA2232272FE5E75 8FDB3670
 toshiba.				      86400 IN DS	38891 8 2 3EF24A44F5FFDA39FE23E4E4E4D2449E55A0B3001EC68A075A38313B 6A4FF0D5
+toshiba.				      86400 IN DS	31999 8 2 A1EB30FD728A2745CDB58059227A37022046E693AAA2232272FE5E75 8FDB3670
 toshiba.				      86400 IN NSEC	total. NS DS RRSIG NSEC
 total.					      172800 IN	NS	d.nic.fr.
 total.					      172800 IN	NS	f.ext.nic.fr.
@@ -19898,8 +19898,8 @@ whoswho.				      86400 IN NSEC	wien. NS DS RRSIG NSEC
 wien.					      172800 IN	NS	dns.ryce-rsp.com.
 wien.					      172800 IN	NS	ns1.dns.business.
 wien.					      172800 IN	NS	ns1.ryce-rsp.com.
-wien.					      86400 IN DS	37382 13 2 FC138234CBFFA4AC0AE9ADE5239ED425FF31D3BC2C9709CCA7BA3DBE 474C0AA7
 wien.					      86400 IN DS	43762 8 2 CE9BA7BC8F43CFE6F1D63CDCC5882BB072BCE1AA1AD0B7E739A8EDFE 60328EC3
+wien.					      86400 IN DS	37382 13 2 FC138234CBFFA4AC0AE9ADE5239ED425FF31D3BC2C9709CCA7BA3DBE 474C0AA7
 wien.					      86400 IN NSEC	wiki. NS DS RRSIG NSEC
 wiki.					      172800 IN	NS	a.nic.wiki.
 wiki.					      172800 IN	NS	b.nic.wiki.
@@ -21895,8 +21895,8 @@ yodobashi.				      172800 IN	NS	a.gmoregistry.net.
 yodobashi.				      172800 IN	NS	b.gmoregistry.net.
 yodobashi.				      172800 IN	NS	k.gmoregistry.net.
 yodobashi.				      172800 IN	NS	l.gmoregistry.net.
-yodobashi.				      86400 IN DS	27041 8 2 703251F269731DB65C3273F5BDE8CA30232212098662B7C4797566AB 99B69375
 yodobashi.				      86400 IN DS	40387 8 2 F2A6E4458136145067FCA10141180BAC9FD4CA768908707D98E5E241 2039A1E3
+yodobashi.				      86400 IN DS	27041 8 2 703251F269731DB65C3273F5BDE8CA30232212098662B7C4797566AB 99B69375
 yodobashi.				      86400 IN NSEC	yoga. NS DS RRSIG NSEC
 yoga.					      172800 IN	NS	a.nic.yoga.
 yoga.					      172800 IN	NS	b.nic.yoga.
